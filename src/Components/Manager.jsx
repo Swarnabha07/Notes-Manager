@@ -184,8 +184,8 @@ const Manager = () => {
               </div>
             ) : (
               <div className="flex flex-col justify-center items-center min-h-[80vh]">
-                <span className="text-4xl font-bold text-gray-300 animate-pulse">
-                  No notes added yet!
+                <span className="text-2xl md:text-4xl font-bold text-gray-300 animate-pulse">
+                  No notes added yet! 
                 </span>
               </div>
             )}
